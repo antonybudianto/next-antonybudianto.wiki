@@ -3,3 +3,4 @@
 - https://www.archibaseplanet.com/download/53c5442a.html
 - https://www.sketchuptextureclub.com/textures/architecture/roofings/thatched-roofs/thatched-roof-texture-seamless-04061
 - https://www.goodtextures.com/image/13338/seamless-and-tileable-wooden-planks-texture-13338
+- https://polyhaven.com/a/planks_brown_10
