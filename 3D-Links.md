@@ -2,3 +2,4 @@
 - https://free-3dtextureshd.com/download/wood-floors-parquet-textures-architecture-parquet-flooring-texture-seamless-bpr-material-high-resolution-free-download-substances-4k/
 - https://www.archibaseplanet.com/download/53c5442a.html
 - https://www.sketchuptextureclub.com/textures/architecture/roofings/thatched-roofs/thatched-roof-texture-seamless-04061
+- https://www.goodtextures.com/image/13338/seamless-and-tileable-wooden-planks-texture-13338
